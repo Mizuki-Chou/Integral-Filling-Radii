@@ -2,7 +2,7 @@
 
 **Ruiqi Zhao — College of Arts and Sciences, The University of Tokyo**
 
-> **Research status:** Proposed complete computer-assisted proof — pending independent expert verification.
+> **Research status:** Proposed complete purely analytic proof (v0.3.0) — pending independent expert verification.
 
 ## Overview
 
@@ -121,7 +121,7 @@ The proposed proof develops several interconnected mathematical mechanisms:
 - An exact characteristic-period description of the integer relation ideal via divided differences of families of projective lines.
 - A four-point phase obstruction and an oriented homotopy two-sphere structure associated with the uncharged faces of a signed configuration.
 - A three-color combinatorial classification of charged configurations, root graphs, and integration over a coloring circle controlling the universal discriminant $P=u^2-4v$ (including the extra two-primary factor).
-- Sharp geometric thresholds for wheels, Gram-determinant concentration, active-interval length bounds ($L-1<5M/21$), and complementary rim spoke bounds ($a+11\delta/6$).
+- Sharp geometric thresholds for wheels, Gram-determinant concentration for completable triangles, subdivision-fan active-block bounds ($(L-1)\Delta<\pi/3$), Cartan angular and phase-chord estimates for short nonwheels, and pole-motion / Euclidean two-circle and ellipse-tangent bounds ($a+3n\delta/4$) excluding long nonwheels without computer assistance.
 - Product-metric classification via graphs, non-existence of compatible persistence retractions across $b_7$ for $\mathbb{CP}^9$, and the stable divided power algebra description.
 
 Together, these mechanisms connect the geometry of projective configurations with the arithmetic structure of integral filling.
@@ -142,15 +142,15 @@ The formula proposed in this project selects the geometric threshold through the
 
 [Read the complete manuscript (PDF)](./Project_AM.pdf)
 
-The current 65-page revised manuscript (superseding the earlier 112-page draft preserved in the Git history) contains the three main theorems (Sections 1–3), the combinatorial and topological discriminant reduction (Sections 4–5), the metric obstruction proof (Sections 6–9), Appendix A documenting the numerical verification certificates, and 17 references.
+The current 73-page revised manuscript (v0.3.0, superseding the earlier 65-page computer-assisted revision and 112-page initial draft preserved in the Git history) contains the three main theorems (Sections 1–3), the combinatorial and topological discriminant reduction (Sections 4–5), a completely self-contained, purely analytic proof of the metric obstruction (Sections 6–9) with 18 explanatory figures, and 44 references.
 
-Further work is directed toward independent mathematical verification and public release of the accompanying verification scripts.
+Further work is directed toward independent mathematical verification and formal peer review.
 
-## Computational Verification
+## Self-Contained Analytic Proof
 
-The proposed proof contains computer-assisted components establishing 7 groups of strict lower bounds via 23 outward-rounded fixed-point rational interval certificates (including Bernstein-basis inequalities) documented in Appendix A.
+Starting with v0.3.0, the proposed proof is completely self-contained and requires no computer-assisted interval arithmetic, external verification scripts, or numerical certificates: all metric bounds in Sections 6–9 are proved analytically using exact rational and degree-six alternating Taylor bounds, removing Appendix A from earlier drafts.
 
-Verification of individual computational certificates does not by itself establish the correctness of the complete mathematical argument.
+Earlier computer-assisted drafts remain preserved in the Git history for transparency.
 
 ## Author Contributions and AI Assistance
 
@@ -164,11 +164,11 @@ Independent expert verification of the complete mathematical argument remains pe
 
 ## Research Status
 
-**Proposed complete computer-assisted proof — pending independent expert verification.**
+**Proposed complete purely analytic proof — pending independent expert verification.**
 
 This repository documents the current research manuscript and its proposed mathematical results. It is intended to facilitate transparent academic discussion, independent verification, and further development.
 
-The manuscript has not undergone formal peer review. Its mathematical conclusions remain provisional pending independent examination of the complete proof, including the mathematical reductions underlying its computational certificates.
+The manuscript has not undergone formal peer review. Its mathematical conclusions remain provisional pending independent examination of the complete proof.
 
 Corrections and substantive improvements will be documented in subsequent versions.
 
