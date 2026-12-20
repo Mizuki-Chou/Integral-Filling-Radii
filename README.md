@@ -1,8 +1,8 @@
 # The Integral Filling Radius of Complex Projective Space
 
-**Ruiqi Zhao — College of Arts and Sciences, The University of Tokyo**
+**Ruiqi Zhao** (The University of Tokyo) · **Zhiyuan Gan** (Tsinghua University) · **Sijin Yu** (Zhejiang University)
 
-> **Research status:** Proposed complete purely analytic proof (v0.3.0) — pending independent expert verification.
+> **Research status:** Proposed complete non-computational proof (v1.0) — pending independent expert verification.
 
 ## Overview
 
@@ -96,7 +96,7 @@ Here:
 - $m_k^{(n)}(t)>1$ gives its exact finite, nonzero order.
 - $m_k^{(n)}(t)=1$ indicates that the class vanishes.
 
-The fundamental class survives at the exact open filling radius. Its order is infinite for $g=1,2$, and is $p$ for $g\geq 3$ with $Q(g)=p^a$. For intermediate product metrics, orders are governed by independent-set sizes in a graph (Theorem 3.4); for example, when $b_3<2t\le b_7$, the fundamental class of $\mathbb{CP}^3\times\mathbb{CP}^3$ has order $3$ under the Riemannian product metric but vanishes under the maximum metric.
+The fundamental class survives at the exact open filling radius. Its order is infinite for $g=1,2$, and is $p$ for $g\geq 3$ with $Q(g)=p^a$. For intermediate product metrics, orders are governed by independent-set sizes in a graph (Theorem 3.5); for example, when $b_3<2t\le b_7$, the fundamental class of $\mathbb{CP}^3\times\mathbb{CP}^3$ has order $3$ under the Riemannian product metric but vanishes under the maximum metric.
 
 The filling-radius formula follows from this integral order theorem and the arithmetic identity
 
@@ -121,7 +121,7 @@ The proposed proof develops several interconnected mathematical mechanisms:
 - An exact characteristic-period description of the integer relation ideal via divided differences of families of projective lines.
 - A four-point phase obstruction and an oriented homotopy two-sphere structure associated with the uncharged faces of a signed configuration.
 - A three-color combinatorial classification of charged configurations, root graphs, and integration over a coloring circle controlling the universal discriminant $P=u^2-4v$ (including the extra two-primary factor).
-- Sharp geometric thresholds for wheels, Gram-determinant concentration for completable triangles, subdivision-fan active-block bounds ($(L-1)\Delta<\pi/3$), Cartan angular and phase-chord estimates for short nonwheels, and pole-motion / Euclidean two-circle and ellipse-tangent bounds ($a+3n\delta/4$) excluding long nonwheels without computer assistance.
+- Sharp geometric thresholds for wheels, Gram-determinant and six-bound quadratic forms for completable triangles, subdivision active-turn bounds ($(L-1)\Delta<\pi/3$), Cartan angular and phase-chord estimates for short nonwheels, and balanced-projection / two-circle chord bounds ($a+5n\delta/6$) excluding long nonwheels without computer assistance.
 - Product-metric classification via graphs, non-existence of compatible persistence retractions across $b_7$ for $\mathbb{CP}^9$, and the stable divided power algebra description.
 
 Together, these mechanisms connect the geometry of projective configurations with the arithmetic structure of integral filling.
@@ -142,29 +142,23 @@ The formula proposed in this project selects the geometric threshold through the
 
 [Read the complete manuscript (PDF)](./Project_AM.pdf)
 
-The current 73-page revised manuscript (v0.3.0, superseding the earlier 65-page computer-assisted revision and 112-page initial draft preserved in the Git history) contains the three main theorems (Sections 1–3), the combinatorial and topological discriminant reduction (Sections 4–5), a completely self-contained, purely analytic proof of the metric obstruction (Sections 6–9) with 18 explanatory figures, and 44 references.
+The current 70-page manuscript (v1.0, superseding v0.3.0 and earlier drafts preserved in the Git history) contains the three main theorems (Sections 1–3), the combinatorial and topological discriminant reduction (Sections 4–5), a completely self-contained, non-computational proof of the metric obstruction (Sections 6–9) with 16 explanatory figures, and 45 references.
 
 Further work is directed toward independent mathematical verification and formal peer review.
 
-## Self-Contained Analytic Proof
+## Self-Contained Non-Computational Proof
 
-Starting with v0.3.0, the proposed proof is completely self-contained and requires no computer-assisted interval arithmetic, external verification scripts, or numerical certificates: all metric bounds in Sections 6–9 are proved analytically using exact rational and degree-six alternating Taylor bounds, removing Appendix A from earlier drafts.
+The proposed proof is completely self-contained and requires no computer-assisted interval arithmetic, external verification scripts, or numerical certificates: all metric bounds in Sections 6–9 are proved analytically.
 
 Earlier computer-assisted drafts remain preserved in the Git history for transparency.
 
-## Author Contributions and AI Assistance
+## Use of AI
 
-The author identified the underlying arithmetic pattern in preliminary mathematical results and manually formulated the conjectured general formula. Throughout the investigation, the author determined the principal research objectives, formulated several major directions for the proof, and guided the overall research strategy.
-
-Generative AI provided substantial assistance in developing the proposed proof along these research directions and conducting the associated computational verification.
-
-AI assistance was also used for LaTeX typesetting, manuscript formatting, and production of the PDF document.
-
-Independent expert verification of the complete mathematical argument remains pending.
+Gemini 4 Neon and GPT 6 Astra were used in the early stages of the project. Starting from a list of candidate formulas suggested by R. Zhao, the authors used AI to search for counterexamples to each. When one candidate resisted disproof, they asked the AI to attempt a proof, which yielded a very long and largely computational argument. After carefully checking it, R. Zhao simplified the argument substantially—using several auxiliary results established as by-products of this process—to obtain a much shorter, entirely non-computational proof of the main result. Z. Gan also contributed mathematical insights and helped write up and verify parts of the proof. All code and associated formalizations were written by S. Yu, assisted by DeepSeek v4.1 Flash. The authors have verified all results, proofs, and text, and accept full responsibility for everything contained in this article.
 
 ## Research Status
 
-**Proposed complete purely analytic proof — pending independent expert verification.**
+**Proposed complete non-computational proof — pending independent expert verification.**
 
 This repository documents the current research manuscript and its proposed mathematical results. It is intended to facilitate transparent academic discussion, independent verification, and further development.
 
@@ -183,14 +177,15 @@ Critical examination, counterexamples, and constructive mathematical feedback ar
 
 ## Citation
 
-Ruiqi Zhao, *The Integral Filling Radius of Complex Projective Space*, research manuscript, 2026.
+Ruiqi Zhao, Zhiyuan Gan, and Sijin Yu, *The Integral Filling Radius of Complex Projective Space*, research manuscript, 2026.
 
-## Author
+## Authors
 
-**Ruiqi Zhao**
+**Ruiqi Zhao** (Corresponding author) — College of Arts and Sciences, The University of Tokyo  
+ORCID: [0009-0003-7217-1319](https://orcid.org/0009-0003-7217-1319) · Contact: richard-zhao@g.ecc.u-tokyo.ac.jp
 
-College of Arts and Sciences, The University of Tokyo
+**Zhiyuan Gan** — Department of Mathematical Sciences, Tsinghua University  
+Contact: ganzy22@mails.tsinghua.edu.cn
 
-ORCID: [0009-0003-7217-1319](https://orcid.org/0009-0003-7217-1319)
-
-Contact: richard-zhao@g.ecc.u-tokyo.ac.jp
+**Sijin Yu** — Ocean College, Zhejiang University  
+Contact: yusijin@zju.edu.cn
